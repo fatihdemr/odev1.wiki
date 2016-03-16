@@ -5,14 +5,15 @@
 **Proje Özeti** : Web uygulamasını kullanan şirketlerde, yönetici çalışan personele iş tanımlayıp bunu web uygulaması üzerinden gönderebilecektir. Aynı zamanda çalışan personel isteklerini, yaşadığı olumsuzlukları vb. durumları bu web uygulaması üzerinden raporlayabilecektir. Şirket yazılımını kullanan müşteriler istek, öneri ve şikayetlerini yine uygulama üzerinden mesaj veya bildirim olarak gönderebilecek ve takip edebilecektir.
 
 **Proje Kaynakları** : Asp.Net MVC, Microsoft Sql server, C#, Javascript, Css3, Html5, Visual Studio
-                                  **Proje Ekibi**
 
-15253653 Ufuk EROL                    ufukerol542@gmail.com             https://github.com/ufukerol
+**Proje Ekibi**
 
-15253652 Fatih DEMİR                 fatih.demir984@gmail.com          https://github.com/fatihdemr
+*  15253653 Ufuk EROL                    ufukerol542@gmail.com             https://github.com/ufukerol
 
-15253651 Fatih BAŞBUĞ                fatihbasbug@gmail.com              https://github.com/fatikkk
+*  15253652 Fatih DEMİR                 fatih.demir984@gmail.com          https://github.com/fatihdemr
 
-15253660 M. Bilal SARIEL            Bilalsariel@gmail.com                 https://github.com/mubil
+*  15253651 Fatih BAŞBUĞ                fatihbasbug@gmail.com              https://github.com/fatikkk
+
+*  15253660 M. Bilal SARIEL            Bilalsariel@gmail.com                 https://github.com/mubil
 
 
