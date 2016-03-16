@@ -3,3 +3,15 @@
 **Proje Konusu** : Müşteri ilişkileri için tasarlanmış ve küçük ölçekli şirketlerin kullanabileceği, müşterilerden geri dönüş, istek, şikayet ve ek özellik gibi bildirimlerini yönetebileceği web tabanlı CRM (**C**ustomer **R**elationship **M**anagement) sistemi projesidir.
 
 **Proje Özeti** : Web uygulamasını kullanan şirketlerde, yönetici çalışan personele iş tanımlayıp bunu web uygulaması üzerinden gönderebilecektir. Aynı zamanda çalışan personel isteklerini, yaşadığı olumsuzlukları vb. durumları bu web uygulaması üzerinden raporlayabilecektir. Şirket yazılımını kullanan müşteriler istek, öneri ve şikayetlerini yine uygulama üzerinden mesaj veya bildirim olarak gönderebilecek ve takip edebilecektir.
+
+**Proje Kaynakları** : Asp.Net MVC, Microsoft Sql server, C#, Javascript, Css3, Html5, Visual Studio
+                                  **Proje Ekibi**
+Ufuk EROL                    ufukerol542@gmail.com             https://github.com/ufukerol
+
+Fatih DEMİR                 fatih.demir984@gmail.com          https://github.com/fatihdemr
+
+Fatih BAŞBUĞ                fatihbasbug@gmail.com              https://github.com/fatikkk
+
+M. Bilal SARIEL            Bilalsariel@gmail.com                 https://github.com/mubil
+
+
