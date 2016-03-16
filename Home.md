@@ -4,6 +4,8 @@
 
 **Proje Özeti** : Web uygulamasını kullanan şirketlerde, yönetici çalışan personele iş tanımlayıp bunu web uygulaması üzerinden gönderebilecektir. Aynı zamanda çalışan personel isteklerini, yaşadığı olumsuzlukları vb. durumları bu web uygulaması üzerinden raporlayabilecektir. Şirket yazılımını kullanan müşteriler istek, öneri ve şikayetlerini yine uygulama üzerinden mesaj veya bildirim olarak gönderebilecek ve takip edebilecektir.
 
+**Projenin sağladığı faydalar (amaç) **: Uygulama üzerinden çalışanların aktif olarak iletişimlerinin sağlanması.Daha az telefon akışı. Bu sayede herhangi bir işin daha kısa zamanda tamamlanabilmesi. Herkese iş paylaşımının en iyi şekilde yapılması. Geri bildirimler alınarak ürünlerin eksik yönlerinin eksik yönlerinin daha rahat tespit edilmesi.
+
 **Proje Kaynakları** : Asp.Net MVC, Microsoft Sql server, C#, Javascript, Css3, Html5, Visual Studio
 
 **Proje Ekibi**
