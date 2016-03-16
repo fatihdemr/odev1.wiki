@@ -6,12 +6,13 @@
 
 **Proje Kaynakları** : Asp.Net MVC, Microsoft Sql server, C#, Javascript, Css3, Html5, Visual Studio
                                   **Proje Ekibi**
-Ufuk EROL                    ufukerol542@gmail.com             https://github.com/ufukerol
 
-Fatih DEMİR                 fatih.demir984@gmail.com          https://github.com/fatihdemr
+15253653 Ufuk EROL                    ufukerol542@gmail.com             https://github.com/ufukerol
 
-Fatih BAŞBUĞ                fatihbasbug@gmail.com              https://github.com/fatikkk
+15253652 Fatih DEMİR                 fatih.demir984@gmail.com          https://github.com/fatihdemr
 
-M. Bilal SARIEL            Bilalsariel@gmail.com                 https://github.com/mubil
+15253651 Fatih BAŞBUĞ                fatihbasbug@gmail.com              https://github.com/fatikkk
+
+15253660 M. Bilal SARIEL            Bilalsariel@gmail.com                 https://github.com/mubil
 
 
